@@ -75,11 +75,11 @@ main(){
 
 	echo "Creating EC2 instance..."
 
-	AMI_ID="ami-0fe18bc3cfa53a248"
+	AMI_ID=""
 	INSTANCE_TYPE="t3.micro"
 	KEY_NAME="shell-scripting-for-devops-key"
-	SUBNET_ID="subnet-03c942251a4ebc380"
-	SECURITY_GROUP_IDS="sg-0f76f5e1886b73222"
+	SUBNET_ID=""
+	SECURITY_GROUP_IDS=""
 	INSTANCE_NAME="Shell-Script-EC2-Demo"
 	create_ec2_instance "$AMI_ID" "$INSTANCE_TYPE" "$KEY_NAME" "$SUBNET_ID" "$SECURITY_GROUP_IDS" "$INSTANCE_NAME"
 
