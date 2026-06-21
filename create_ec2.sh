@@ -77,7 +77,7 @@ main(){
 
 	AMI_ID=""
 	INSTANCE_TYPE="t3.micro"
-	KEY_NAME="shell-scripting-for-devops-key"
+	KEY_NAME=""
 	SUBNET_ID=""
 	SECURITY_GROUP_IDS=""
 	INSTANCE_NAME="Shell-Script-EC2-Demo"
